@@ -570,5 +570,5 @@ The overview page allows users to quickly assess the organisation's workforce an
 
 
 ### Employee Attrition Analysis Overview
-![Employee Attrition Overview Dashboard](HR%20ANALYTICS%20EMPLOYEE%20ATTRITION%20OVERVIEW%20DASHBOARD.png).
+![Employee Attrition Overview Dashboard](HR%20ANALYTICS%20EMPLOYEE%20PROFILE%20DASHBOARD.png).
 
