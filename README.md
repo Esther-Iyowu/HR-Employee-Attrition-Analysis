@@ -602,3 +602,37 @@ The page highlights differences in attrition across employee age groups and tenu
 
 *Figure 2: Employee Profile and Pay dashboard developed using Power BI.*
 
+
+
+### Page 3 – Work Experience and Wellbeing
+
+The third dashboard page focuses on workplace experiences and employee wellbeing, examining how different work-related factors are associated with employee attrition.
+
+It includes:
+
+- Attrition Rate by Job Involvement
+- Attrition Rate by Work-Life Balance
+- Attrition Rate by Environment Satisfaction
+- Total Employees and Attrition Rate by Job Satisfaction
+- Attrition Rate by Business Travel
+- Attrition Rate by Distance Group
+
+This page provides insights into the relationship between workplace experiences, employee satisfaction and attrition patterns.
+
+#### Dashboard Screenshot
+
+![Work Experience and Wellbeing Dashboard](screenshots/hr-attrition-work-experience-wellbeing.png)
+
+*Figure 3: Work Experience and Wellbeing dashboard developed using Power BI.*
+
+### Dashboard Features
+
+The Power BI report includes:
+
+- Interactive slicers for Department, Gender and Job Role.
+- KPI cards for monitoring key workforce metrics.
+- Comparative charts for exploring attrition across employee groups.
+- Visual analysis of demographic, compensation and workplace factors.
+
+These features allow users to explore the data dynamically and identify patterns across different employee categories.
+
