@@ -636,3 +636,75 @@ The Power BI report includes:
 
 These features allow users to explore the data dynamically and identify patterns across different employee categories.
 
+
+
+
+
+
+## 10. Business Recommendations
+
+Based on the findings from the exploratory data analysis, the following recommendations are proposed to help the organisation address employee attrition and improve employee retention.
+
+### 1. Improve Retention Among Sales Representatives
+
+**Finding:** Sales Representatives recorded the highest job-role attrition rate at 39.76%.
+
+**Recommendation:** Investigate the factors contributing to high turnover among Sales Representatives. Review sales targets, workload, incentive structures, management support and career progression opportunities.
+
+### 2. Strengthen Employee Onboarding and Retention
+
+**Finding:** Employees with 0–2 years at the company recorded the highest tenure-based attrition rate at 29.80%.
+
+**Recommendation:** Introduce structured onboarding programmes, mentorship opportunities, regular employee check-ins and early-career support to improve the employee experience and encourage long-term retention.
+
+### 3. Review Overtime and Workload Management
+
+**Finding:** Employees working overtime recorded an attrition rate of 30.53%, compared with 10.44% among employees who did not work overtime.
+
+**Recommendation:** Review overtime practices, monitor employee workloads and ensure adequate staffing. Managers should identify teams experiencing frequent overtime and explore ways to distribute workloads more effectively.
+
+### 4. Improve Employee Satisfaction and Work-Life Balance
+
+**Finding:** Employees reporting bad work-life balance recorded the highest attrition rate at 31.25%. Employees with low job satisfaction also recorded higher attrition.
+
+**Recommendation:** Conduct regular employee satisfaction surveys, encourage healthy work-life boundaries, provide appropriate employee support and address workplace concerns raised by employees.
+
+### 5. Review Compensation and Career Development Opportunities
+
+**Finding:** Employees who left earned approximately 29.9% less on average than employees who stayed. Attrition also varied across job levels and promotion-tenure categories.
+
+**Recommendation:** Conduct periodic compensation reviews to assess pay competitiveness across roles and job levels. Improve transparency around promotion criteria and provide clearer career development opportunities.
+
+### 6. Reassess Frequent Business Travel
+
+**Finding:** Employees who travelled frequently recorded an attrition rate of 24.91%, compared with 8% among employees who did not travel.
+
+**Recommendation:** Review business travel expectations, explore alternatives to unnecessary travel and provide adequate flexibility and support for employees whose roles involve frequent travel.
+
+### Recommendation Summary
+
+The organisation should prioritise improving retention among Sales Representatives, strengthening early employee support, reviewing overtime practices and improving employee satisfaction and work-life balance.
+
+Compensation, career progression and business travel arrangements should also be reviewed as part of a broader employee retention strategy.
+
+These recommendations are based on observed patterns and associations in the dataset.
+
+
+
+## 11. Conclusion
+
+This project analysed employee attrition using the IBM HR Analytics Employee Attrition dataset, which contains 1,470 employee records.
+
+Using Power BI, the data was cleaned, explored and visualised to identify workforce characteristics and factors associated with employee attrition.
+
+The analysis revealed an overall attrition rate of 16.12%, with notable differences across departments, job roles, age groups and employee tenure categories.
+
+Some of the most significant patterns included the high attrition rate among Sales Representatives (39.76%), employees working overtime (30.53%) and employees with 0–2 years at the company (29.80%). Lower job satisfaction, poor work-life balance and frequent business travel were also associated with higher attrition.
+
+The findings highlight the importance of understanding employee experiences, workload, compensation, career development and workplace conditions when developing retention strategies.
+
+Overall, this project demonstrates how data analysis and visualisation can help organisations identify employee attrition patterns, uncover areas requiring further investigation and make more informed workforce decisions.
+
+While the analysis identifies associations rather than proving causation, the findings provide a useful starting point for developing targeted employee retention strategies.
+
+
