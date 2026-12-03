@@ -156,7 +156,7 @@ The following relationships were examined:
 
 **Result:** No violations were identified in the relationships checked.
 
-### 6.8 Categorical Value Standardization
+### 6.9 Categorical Value Standardization
 
 Replaced numeric codes with their corresponding descriptive labels in the following columns using the dataset's source documentation:
 
@@ -168,7 +168,7 @@ Replaced numeric codes with their corresponding descriptive labels in the follow
 - `RelationshipSatisfaction`
 - `WorkLifeBalance`
 
-### 6.9 Text Data Cleaning
+### 6.10 Text Data Cleaning
 
 Applied the Trim and Clean transformations to relevant text columns as a preventive measure to remove potential leading or trailing spaces and non-printable characters, ensuring consistency across text fields.
 
@@ -186,7 +186,7 @@ The data preparation process resulted in the following:
 
 The three constant columns were excluded, while valid zero values and all employee records were retained.
 
-The prepared dataset is now ready for further exploratory data analysis and subsequent SQL analysis.
+The prepared dataset is now ready for further exploratory data analysis.
 
 ### Dataset Before Cleaning
 ![Before Cleaning](HR%20Attrition%20-%20Before%20Cleaning.png)
