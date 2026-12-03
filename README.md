@@ -621,7 +621,7 @@ This page provides insights into the relationship between workplace experiences,
 
 #### Dashboard Screenshot
 
-![Work Experience and Wellbeing Dashboard](screenshots/hr-attrition-work-experience-wellbeing.png)
+![Work Experience and Wellbeing Dashboard](HR%20ANALYTICS%20WORK%20EXPERIENCE%20AND%20WELLBEING.png)
 
 *Figure 3: Work Experience and Wellbeing dashboard developed using Power BI.*
 
