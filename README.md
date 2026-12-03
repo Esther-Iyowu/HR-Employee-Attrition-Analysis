@@ -569,5 +569,6 @@ The overview page allows users to quickly assess the organisation's workforce an
 * HR Attrition Overview dashboard built using Power BI.*
 
 
-
+### Employee Attrition Analysis Overview
+![Employee Attrition Overview Dashboard](HR%20ANALYTICS%20EMPLOYEE%20ATTRITION%20OVERVIEW%20DASHBOARD.png).
 
