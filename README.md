@@ -545,7 +545,10 @@ Overall, the findings highlight overtime, work-life balance, job role, age, job 
 
 ## 9. Power BI Dashboard Development
 
-The dashboard development phase brings together the key findings from the exploratory data analysis into an interactive Power BI report.
+An interactive three-page Power BI dashboard was developed to present the findings from the exploratory data analysis and provide a deeper understanding of employee attrition patterns.
+
+The dashboard is organised into three sections, covering overall workforce attrition, employee demographics and compensation, and workplace experience and wellbeing.
+
 
 ### Page 1 – HR Attrition Overview
 
@@ -566,9 +569,36 @@ The overview page allows users to quickly assess the organisation's workforce an
 ### Dashboard Screenshot
 
 ![HR Attrition Overview Dashboard](HR%20ANALYTICS%20EMPLOYEE%20ATTRITION%20OVERVIEW%20DASHBOARD.png).
-* HR Attrition Overview dashboard built using Power BI.*
 
+
+
+*Figure 1: HR Attrition Overview dashboard developed using Power BI.*
+
+
+
+
+### Page 2 – Employee Profile and Pay
+
+The second dashboard page explores employee demographics, compensation, length of service and career progression to identify patterns associated with employee attrition.
+
+It includes:
+
+- Attrition Rate by Age Group
+- Attrition Rate by Tenure Group
+- Average Monthly Income by Job Level and Attrition
+- Attrition Rate by Marital Status
+- Attrition Rate by Promotion Tenure Group
+
+Interactive slicers allow users to explore the analysis by:
+
+- Department
+- Gender
+- Job Role
+
+The page highlights differences in attrition across employee age groups and tenure categories while examining income differences across job levels and attrition status.
 
 ### Employee Attrition Analysis Overview
 ![Employee Attrition Overview Dashboard](HR%20ANALYTICS%20EMPLOYEE%20PROFILE%20DASHBOARD.png).
+
+*Figure 2: Employee Profile and Pay dashboard developed using Power BI.*
 
